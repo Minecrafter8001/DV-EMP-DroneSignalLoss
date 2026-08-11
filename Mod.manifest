@@ -1,0 +1,18 @@
+[mod_information]
+
+id="mc.EMP_DSL"
+name="EMP Drone Signal Loss"
+description="Simulates recon craft-link failure under EMP, Fiber optics are expensive ok?"
+brief="EMP recon craft feed failure simulation"
+author="minecrafter"
+credits=[]
+
+[version]
+
+version_major=1
+version_minor=0
+version_bugfix=0
+
+[manifest_definitions]
+
+manifest_version=2.2
